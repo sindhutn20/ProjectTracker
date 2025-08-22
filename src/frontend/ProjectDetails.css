@@ -1,0 +1,311 @@
+
+
+.project-details-page {
+ 
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.project-details-header {
+ display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem 2rem;
+  background: linear-gradient(to right, #dfe9f3, #ffffff);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.project-details-header h2{
+  margin-left: 20px;
+}
+
+.add-task-button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.task-table th,
+.task-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.section-header td {
+  font-weight: bold;
+  background-color: #f3f3f3;
+}
+
+.pill {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: white;
+}
+
+.pill.low {
+  background-color: #4fc3f7;
+}
+
+.pill.medium {
+  background-color: #ffb74d;
+}
+
+.pill.high {
+  background-color: #ba68c8;
+}
+
+.pill.status-pending {
+  background-color: #26c6da;
+}
+
+.pill.status-inprogress {
+  background-color: #ffca28;
+}
+
+.pill.status-completed {
+  background-color: #66bb6a;
+}
+
+.assignee-icon {
+  margin-right: 6px;
+}
+
+.no-task-row td {
+  color: #aaa;
+  font-style: italic;
+  text-align: center;
+}
+.pill {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.pill.pending {
+  background-color: #f39c12; 
+}
+
+.pill.inprogress {
+  background-color: #3498db; 
+}
+
+.pill.completed {
+  background-color: #2ecc71; 
+}
+
+
+.project-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-task-btn {
+  padding: 8px 14px;
+  background: #538ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+  font-size: 14px;
+}
+.add-task-btn:hover{
+  background-color: #5e5e5e;
+}
+
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form select {
+  padding: 8px;
+  min-width: 180px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.task-form button {
+  background-color: #2196f3;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.section-header {
+  background-color: #eee;
+  font-weight: bold;
+}
+
+.pill {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.pill.low {
+  background-color: #c8e6c9;
+  color: #256029;
+}
+
+.pill.medium {
+  background-color: #fff9c4;
+  color: #827717;
+}
+
+.pill.high {
+  background-color: #ffcdd2;
+  color: #b71c1c;
+}
+
+.pill.pending {
+  background-color: #ffe0b2;
+  color: #e65100;
+}
+
+.pill.inprogress {
+  background-color: #bbdefb;
+  color: #0d47a1;
+}
+
+.pill.completed {
+  background-color: #c8e6c9;
+  color: #2e7d32;
+}
+
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px; 
+  align-items: center;
+}
+
+
+.task-form input,
+.task-form select,
+.task-form textarea,
+.task-form button {
+  width: 70%;
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.task-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+
+.task-form button {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.task-form button:hover {
+  background-color: #1976d2;
+}
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.home-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #2e2f30;
+}
+
+.home-btn:hover {
+  color: #0056b3;
+}
+
+.filter-container {
+  position: relative;
+  display: inline-block;
+}
+
+
+.filter-dropdown {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  z-index: 100;
+  width: 150px;
+}
+
+.filter-dropdown-btn{
+  border-radius: 6px;
+  padding:  8px 14px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+.filter-dropdown-btn:hover{
+  cursor: pointer;
+  background-color: #e1e1e1;
+}
+
+/* Checkbox labels */
+.filter-dropdown label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+
+/* Search input in dropdown */
+.filter-dropdown input[type="text"] {
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.assignee-list {
+  max-height: 140px;   /* shows ~5 names depending on font size */
+  overflow-y: auto;
+  padding-right: 5px;
+}

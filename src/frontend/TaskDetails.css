@@ -1,0 +1,141 @@
+.task-details-page {
+  max-width: 65%;
+  margin: 0 auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dfe9f3, #f7fafc);
+  margin-top: 40px;
+}
+
+.task-details-page h2 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.task-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px 20px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto 1fr;
+  font-size: 20px;
+}
+
+.task-column {
+  flex: 1;
+}
+
+
+.task-column p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.task-column p strong {
+  display: inline-block;
+  min-width: 100px; 
+}
+
+
+.task-description {
+  margin-top: 20px;
+}
+
+.task-description p {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+
+label.edit input,
+label textarea {
+  width: 98%;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px;
+}
+
+label select{
+    width: 100%;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 18px;
+  padding: 10px;
+}
+
+
+.task-details-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.task-details-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.task-details-actions button:hover{
+  background-color: #7d7d7d;
+}
+
+.task-details-actions button:first-child {
+  background:#2552a0;
+  color: white;
+}
+
+.task-details-actions button:first-child:hover{
+  background-color: #7d7d7d ;
+}
+
+.task-details-actions .delete-btn {
+  background: #2552a0;
+  color: white;
+}
+
+.task-details-actions button:last-child {
+  background:#2552a0;
+  color: white;
+}
+
+.task-details-actions button:last-child:hover{
+  background-color: #7d7d7d ;
+}
+
+ .description {
+  grid-column: 1 / span 4;
+  margin-top: 15px;
+  margin-bottom: 20px;
+ 
+}
+
+.task-info .description-box {
+  margin-top: 15px;
+  padding: 12px;
+  border: 2px dotted #7f8c8d;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  white-space: pre-wrap; 
+  word-wrap: break-word; 
+  overflow-wrap: anywhere; 
+  min-height: 120px; 
+}
+
