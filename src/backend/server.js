@@ -158,10 +158,15 @@ const app = express();
 const PORT = process.env.PORT || 5175;
 const SECRET_KEY = process.env.SECRET_KEY;
 
-const allowedOrigins = ['http://localhost:5173']; 
+
+
+const allowedOrigins = [
+  'http://localhost:5173',
+   'https://project-tracker-eight-neon.vercel.app/'
+];
 
 app.use(cors({
-  origin: ['http://localhost:5173'], // Update with your actual frontend URL
+  origin: allowedOrigins,
   credentials: true
 }));
 app.use(express.json());

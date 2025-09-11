@@ -168,7 +168,7 @@ const AddTask = () => {
 
 
   useEffect(() => {
-    fetch('http://localhost:5175/users', {
+    fetch('https://projecttracker-1-e0dl.onrender.com/users', {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then(res => {

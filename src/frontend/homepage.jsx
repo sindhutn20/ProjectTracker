@@ -48,7 +48,7 @@ const HomePage = () => {
 
   const fetchUser = async () => {
     try {
-      const res = await fetch('http://localhost:5175/me', {
+      const res = await fetch('https://projecttracker-1-e0dl.onrender.com/me', {
         headers: { Authorization: `Bearer ${token}` },
       });
       if (res.ok) {
