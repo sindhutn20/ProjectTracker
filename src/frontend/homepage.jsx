@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { FaUserCircle, FaPlus } from 'react-icons/fa';
 import { useNavigate } from 'react-router-dom';
-import './HomePage.css';
+import './homepage.css';
 
 const HomePage = () => {
   const [searchTerm, setSearchTerm] = useState('');
