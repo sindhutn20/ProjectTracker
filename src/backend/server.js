@@ -149,8 +149,8 @@ import jwt from 'jsonwebtoken';
 import bcrypt from 'bcryptjs';
 import dotenv from 'dotenv';
 
-import User from './database/User.js';
-import Project from './database/Project.js';
+import User from './databse/User.js';
+import Project from './databse/Project.js';
 
 dotenv.config();
 
@@ -158,19 +158,23 @@ const app = express();
 const PORT = process.env.PORT || 5175;
 const SECRET_KEY = process.env.SECRET_KEY;
 
+const allowedOrigins = ['http://localhost:5173']; 
+
 app.use(cors({
-  origin: ['http://localhost:3000', 'https://project-tracker-eight-neon.vercel.app/'], // Update with your actual frontend URL
+  origin: ['http://localhost:5173'], // Update with your actual frontend URL
   credentials: true
 }));
 app.use(express.json());
 
-// 🔗 MongoDB Connection
+
+
+
 mongoose.connect(process.env.MONGO_URI, {
   useNewUrlParser: true,
   useUnifiedTopology: true
 })
-.then(() => console.log('✅ MongoDB Atlas connected'))
-.catch(err => console.error('❌ MongoDB connection error:', err));
+.then(() => console.log(' MongoDB Atlas connected'))
+.catch(err => console.error('MongoDB connection error:', err));
 
 // 🔐 Signup
 app.post('/signup', async (req, res) => {
@@ -225,7 +229,7 @@ const authMiddleware = (req, res, next) => {
   }
 };
 
-// 📁 Get All Projects
+
 app.get('/projects', authMiddleware, async (req, res) => {
   try {
     const projects = await Project.find({});
@@ -235,7 +239,7 @@ app.get('/projects', authMiddleware, async (req, res) => {
   }
 });
 
-// ➕ Create Project (Admins Only)
+
 app.post('/projects', authMiddleware, async (req, res) => {
   const { title, description } = req.body;
 
@@ -252,7 +256,7 @@ app.post('/projects', authMiddleware, async (req, res) => {
   }
 });
 
-// 👤 Get All Users (Public)
+
 app.get('/users', async (req, res) => {
   try {
     const users = await User.find({}, 'name email role');
@@ -262,7 +266,7 @@ app.get('/users', async (req, res) => {
   }
 });
 
-// 🙋‍♀️ Get Logged-In User Info
+
 app.get('/me', authMiddleware, async (req, res) => {
   try {
     const user = await User.findOne({ email: req.user.email }, 'name email role');
@@ -274,8 +278,8 @@ app.get('/me', authMiddleware, async (req, res) => {
   }
 });
 
-// ❌ 404 Handler
+
 app.use((req, res) => res.status(404).json({ message: 'Not Found' }));
 
-// 🚀 Start Server
+
 app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
