@@ -158,6 +158,8 @@ const app = express();
 const PORT = process.env.PORT || 5175;
 const SECRET_KEY = process.env.SECRET_KEY;
 
+app.options('*', cors());
+
 
 
 const allowedOrigins = [
@@ -168,9 +170,9 @@ const allowedOrigins = [
 app.use(cors({
   origin: function (origin, callback) {
     if (!origin || allowedOrigins.includes(origin)) {
-      callback(null, true);  // allow
+      callback(null, true);
     } else {
-      callback(null, false); // deny without crashing
+      callback(null, false);
     }
   },
   credentials: true
