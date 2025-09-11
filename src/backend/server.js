@@ -158,27 +158,25 @@ const app = express();
 const PORT = process.env.PORT || 5175;
 const SECRET_KEY = process.env.SECRET_KEY;
 
-app.options('*', cors());
-
-
-
 const allowedOrigins = [
   'http://localhost:5173',
-   'https://project-tracker-eight-neon.vercel.app/'
+  'https://project-tracker-eight-neon.vercel.app'
 ];
 
 app.use(cors({
   origin: function (origin, callback) {
     if (!origin || allowedOrigins.includes(origin)) {
-      callback(null, true);
+      callback(null, true);  // ✅ allow
     } else {
-      callback(null, false);
+      callback(null, false); // ❌ deny but don’t crash
     }
   },
   credentials: true
 }));
 
-
+// ✅ preflight handling (must be "*" not URL!)
+app.options('*', cors());
+app.use(express.json());
 
 
 mongoose.connect(process.env.MONGO_URI, {
